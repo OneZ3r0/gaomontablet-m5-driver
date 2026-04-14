@@ -9,3 +9,5 @@ Also see the [AUR](https://aur.archlinux.org/packages/gaomontablet-m5-driver) pa
 ```bash
 paru -S gaomontablet-m5-driver 
 ```
+
+![gaomontablet-driver-ui-preview](gaomontablet-driver-ui-preview.png)
